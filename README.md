@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Aryan%20Raj&fontAlign=50&fontAlignY=35&desc=CSE%20(AI%2FML)%20%C2%B7%20ML%20Systems%20%26%20Backend%20Engineering&descAlign=50&descAlignY=56&color=0:0f172a,30:0b3b60,70:0f766e,100:f59e0b&fontColor=ffffff" alt="Aryan Raj" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=14B8A6&center=true&vCenter=true&width=760&lines=CSE+(AI+%26+ML)+Undergrad+%40+IILM+University;Building+ML+systems+in+Python;Backend+services+with+Java+%26+Flask;Learning+by+shipping+real+projects" alt="Typing intro" />
+  <img src="./assets/header.svg" alt="Aryan Raj — AI/ML Engineer in the making · ML Systems & Backend" width="100%" />
 </p>
 
 <p align="center">
@@ -12,17 +8,9 @@
   <img src="https://komarev.com/ghpvc/?username=Aryan-Raj-cs27&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
----
-
-## 👋 About Me
-
-- 🎓 **B.Tech CSE (AI & ML)** at IILM University, Greater Noida (class of 2027)
-- 🧠 I work on **applied machine learning** (TensorFlow, scikit-learn) and the **backend services** that put models to use (Flask, Java)
-- 🛡️ Led a 5-member team that built a **hybrid ML intrusion detection system** (Random Forest + CNN-LSTM), deployed live
-- ☁️ Currently building my capstone: **fault-aware ML/DL early warning and risk-based scheduling for cloud systems**
-- 🏅 AI-ML Professional Certificate: **AICTE EduSkills × Google for Developers**
-
----
+<p align="center">
+  <img src="./assets/about.svg" alt="About me: B.Tech CSE (AI & ML) at IILM University (2027). Applied ML with TensorFlow and scikit-learn plus backend services with Flask and Java. Led a 5-member team building a hybrid ML intrusion detection system. Capstone on fault-aware ML for cloud systems. AICTE x Google for Developers AI-ML certificate." width="100%" />
+</p>
 
 ## 🚀 Featured Projects
 
@@ -153,5 +141,5 @@
 - **Keep it simple and documented:** clear code and a README that someone else can follow.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f172a,35:0b3b60,70:0f766e,100:f59e0b" alt="footer" />
+  <img src="./assets/footer.svg" alt="Thanks for visiting" width="100%" />
 </p>
